@@ -4,3 +4,10 @@
 9d8cdc6)
 <img width="960" alt="ss tugas 22" src="https://github.com/putritpgst/APSD/assets/164114901/de0b6e29-739d-4390-9f2b-f87495a8a978">
 
+![cs1](https://github.com/putritpgst/APSD/assets/164114901/dc0cf15d-06c9-46a1-8fd8-96fd454d00c6)
+![cs2](https://github.com/putritpgst/APSD/assets/164114901/4e7c17bd-5975-4f7b-9a86-777acdb6f76c)
+![cs3](https://github.com/putritpgst/APSD/assets/164114901/a904e45f-fa70-4bce-ab98-ba9d216ad009)
+![cs4](https://github.com/putritpgst/APSD/assets/164114901/510e0ae6-7c03-4033-8adf-abc5007c5629)
+![ss1](https://github.com/putritpgst/APSD/assets/164114901/5b45b17a-d682-42f4-a3cf-bb3ab8d81efa)
+![ss2](https://github.com/putritpgst/APSD/assets/164114901/fe2e9293-8242-4a11-933d-57ad6e75db54)
+![ss3](https://github.com/putritpgst/APSD/assets/164114901/d0eacc42-e713-4c3f-b12c-c30d5bf48ff4)
