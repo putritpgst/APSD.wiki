@@ -13,3 +13,4 @@
 ![cs5](https://github.com/putritpgst/APSD/assets/164114901/59572080-609b-4c1b-8466-c7cd29c11dfd)
 tritpgst/APSD/assets/164114901/fe2e9293-8242-4a11-933d-57ad6e75db54)
 ![ss3](https://github.com/putritpgst/APSD/assets/164114901/d0eacc42-e713-4c3f-b12c-c30d5bf48ff4)
+![tugas5](https://github.com/putritpgst/APSD/assets/164114901/aa1c8c84-ade8-4f91-ac37-7cb93206ed79)
