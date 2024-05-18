@@ -12,5 +12,8 @@
 ![ss2](https://github.com/pu
 ![cs5](https://github.com/putritpgst/APSD/assets/164114901/59572080-609b-4c1b-8466-c7cd29c11dfd)
 tritpgst/APSD/assets/164114901/fe2e9293-8242-4a11-933d-57ad6e75db54)
-![ss3](https://github.com/putritpgst/APSD/assets/164114901/d0eacc42-e713-4c3f-b12c-c30d5bf48ff4)
+![ss3](https://github.com/
+![Screenshot 2024-05-18 122323](https://github.com/putritpgst/APSD/assets/164114901/dc0e3e71-99e2-42fa-b924-6b07a9a5a86d)
+putritpgst/APSD/assets/164114901/d0eacc42-e713-4c3f-b12c-c30d5bf48ff4)
 ![tugas5](https://github.com/putritpgst/APSD/assets/164114901/aa1c8c84-ade8-4f91-ac37-7cb93206ed79)
+![Screenshot 2024-05-18 122158](https://github.com/putritpgst/APSD/assets/164114901/7c257437-3df4-4109-b73f-91bed863f9fb)
